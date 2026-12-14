@@ -1,3 +1,59 @@
+const burger = document.querySelector("#burger");
+
+
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const burger = document.querySelector("#burger");
+    const navLinks = document.querySelector("#navLinks");
+
+    
+    if (!burger || !navLinks) return;
+
+    function closeMenu() {
+        burger.classList.remove("active");
+        navLinks.classList.remove("active");
+
+        burger.setAttribute("aria-expanded", "false");
+        burger.setAttribute("aria-label", "Open navigation");
+    }
+
+    burger.addEventListener("click", () => {
+
+        const isOpen = !navLinks.classList.contains("active");
+
+        burger.classList.toggle("active", isOpen);
+        navLinks.classList.toggle("active", isOpen);
+
+        burger.setAttribute("aria-expanded", isOpen);
+        burger.setAttribute(
+            "aria-label",
+            isOpen ? "Close navigation" : "Open navigation"
+        );
+    });
+
+    navLinks.querySelectorAll("a").forEach(link => {
+        link.addEventListener("click", closeMenu);
+    });
+
+    document.addEventListener("click", (e) => {
+        if (!burger.contains(e.target) &&
+            !navLinks.contains(e.target)) {
+            closeMenu();
+        }
+    });
+
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") closeMenu();
+    });
+
+});
+
+
+
+
+
+
 
 (function(){
   var track=document.querySelector('[data-track]'),
@@ -535,5 +591,6 @@ const footerYear = document.querySelector("#footer-year");
 if (footerYear) {
     footerYear.textContent = new Date().getFullYear();
 }
+
 
 
