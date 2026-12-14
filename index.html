@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>T&l Autologic</title>
+<link rel="shortcut icon" href="images/favicon (1).ico" type="image/x-icon">
+<meta name="description"
+    content="T & L Autologic is an RMI-accredited mechanical workshop with qualified technicians providing servicing and repairs for trucks, agricultural machinery, generators, motorcycles and diesel engines.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="nav" id="nav">
+    <a class="logo" href="#hero">
+        <!-- <span class="logo-mark">T&L</span>
+        <span>T & L AUTOLOGIC</span> -->
+        <img src="images/logo-white.png" alt="">
+    </a>
+
+    <nav aria-label="Main navigation">
+        <a href="#about">Why Choose Us</a>
+        <a href="#work">Services</a>
+        <a href="#partners">Partners</a>
+        <a href="https://wa.me/27685792615?text=Hello%2C%20I%20would%20like%20to%20book%20a%20service."
+            class="nav-cta"
+            target="_blank"
+            rel="noopener noreferrer">
+                Book a Service ↗
+            </a>
+    </nav>
+</header>
+
+
+<div class="bar" aria-hidden="true">
+    <span id="page-progress"></span>
+</div>
+
+
+<section class="hero track" id="hero" data-track>
+  <div class="pin hero-pin">
+    <div class="scene" aria-hidden="true">
+  <div class="photo" style="--photo:url('images/bike.jpg')"></div>
+  </div>
+
+    <div class="stage" data-stage>
+      <!-- <p class="kicker">Workshop for working machines</p> -->
+      <p class="kicker">T & L AUTOLOGIC / RMI ACCREDITED WORKSHOP</p>
+      <h1 id="heroTitle">Keep it <br>running.</h1>
+      <p class="lede">
+          Professional mechanical servicing and repairs for heavy-duty
+          trucks, agricultural machinery, generators, motorcycles and
+          diesel engines.
+      </p>
+      <div class="cta">
+        <a href="#contact" data-contact-open class="btn">Book a service</a>
+        <!-- <a href="#services" class="btn ghost">See what we repair</a> -->
+      </div>
+
+      <div class="accreditation">
+        <span class="accreditation-mark">RMI</span>
+        <div>
+            <strong>RMI ACCREDITED WORKSHOP</strong>
+            <small>Qualified technicians. Professional workmanship.</small>
+        </div>
+    </div>
+
+    </div>
+
+    <div class="stage" data-stage>
+      <h2>Downtime costs more than the repair.</h2>
+      <p class="lede">We combine experience, skilled workmanship and dependable service to keep your vehicles and equipment performing at their best. From routine maintenance to complex repairs, our focus is on quality work, honest advice and reliable results.</p>
+    </div>
+
+    <div class="stage" data-stage>
+      <h2>Built on hours in the bay.</h2>
+      <div class="facts">
+        <div><b>5+</b><span>years on diesel</span></div>
+        
+        <div><b>Public</b><span>sector service partnerships</span></div>
+      </div>
+    </div>
+
+    <div class="stage" data-stage>
+      <h2>Professional repairs. Trusted workmanship.</h2>
+        <ul class="list">
+            <li><strong>RMI-aligned standards</strong>: quality workmanship and professional service</li>
+            <li><strong>Qualified technicians</strong>: experienced support for maintenance and repairs</li>
+            <li><strong>Reliable workshop service</strong>: inspections, diagnostics and ongoing vehicle care</li>
+        </ul>
+
+    <div class="stage" data-stage>
+      <h2>Ready when you are.</h2>
+      <p class="lede">Tell us what's wrong and we'll book you in. Most quotes come back the same day.</p>
+      <div class="cta">
+        <a href="#contact" data-contact-open class="btn">Book a service</a>
+        <a href="#work" class="btn ghost">See what we repair</a>
+      </div>
+    </div>
+
+    <svg class="dial" viewBox="0 0 200 120" aria-hidden="true">
+      <path d="M20 110 A80 80 0 0 1 180 110" fill="none" stroke="rgba(255,255,255,.18)" stroke-width="10" stroke-linecap="round"/>
+      <path id="arc" d="M20 110 A80 80 0 0 1 180 110" fill="none" stroke="#00A650" stroke-width="10" stroke-linecap="round" pathLength="100" stroke-dasharray="100" stroke-dashoffset="100"/>
+      <g id="needle" transform="rotate(-90 100 110)"><line x1="100" y1="110" x2="100" y2="40" stroke="#E4002B" stroke-width="3" stroke-linecap="round"/></g>
+      <circle cx="100" cy="110" r="7" fill="#fff"/>
+      <text x="100" y="100" text-anchor="middle" id="rpm">0 rpm</text>
+    </svg>
+    <div class="dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <p class="scrollhint" id="hint">Scroll to rev up</p>
+  </div>
+</section>
+
+<section class="svc" id="services" aria-label="What we repair">
+  <div class="pin svc-pin">
+    <h2 class="svc-head">What we repair</h2>
+    <div class="svc-item" data-title="Trucks and trailers" data-desc="Full service, brakes and gearboxes."></div>
+    <div class="svc-item" data-title="Tractors and plant" data-desc="Engines, hydraulics and PTO work."></div>
+    <div class="svc-item" data-title="Generators" data-desc="Servicing, load testing and rebuilds so backup power starts when it matters."></div>
+    <div class="svc-item" data-title="Motorcycles" data-desc="Routine servicing, diagnostics and repairs."></div>
+    <div class="svc-item" data-title="Diesel engines" data-desc="Injector, turbo and full engine rebuilds."></div>
+    <div class="ticks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    <ul class="sr"><li>Trucks and trailers</li><li>Tractors and plant</li><li>Generators</li><li>Motorcycles</li><li>Diesel engines</li></ul>
+  </div>
+</section>
+
+
+<section class="about-journey" id="about">
+
+    <div class="journey-pin">
+
+        <div class="journey-progress">
+            <span id="journey-progress-bar"></span>
+        </div>
+
+        <!-- BACKGROUND IMAGES -->
+        <div class="journey-background">
+            <img src="images/truck.jpg" class="journey-bg active" alt="">
+            <img src="images/small-machinery.jpg" class="journey-bg" alt="">
+            <img src="images/diagnostics.jpg" class="journey-bg" alt="">
+        </div>
+
+        <div class="journey-overlay"></div>
+
+        <!-- CHAPTER 01 -->
+        <article class="journey-chapter active">
+
+            <span class="journey-number">01</span>
+
+            <div class="journey-content">
+                <span class="journey-label">THE FOUNDATION / ABOUT US</span>
+
+                <h2>
+                    Machines don't<br>
+                    keep themselves<br>
+                    <span>moving.</span>
+                </h2>
+
+                <p>
+                    Behind every working truck, productive farm and
+                    reliable generator is a machine that needs the
+                    right attention. That's where we come in.
+                </p>
+            </div>
+
+            <span class="journey-side">T & L AUTOLOGIC / EST. WORKSHOP</span>
+
+        </article>
+
+
+        <!-- CHAPTER 02 -->
+        <article class="journey-chapter">
+
+            <span class="journey-number">02</span>
+
+            <div class="journey-content">
+                <span class="journey-label">OUR CAPABILITY / THE WORK</span>
+
+                <h2>
+                    From the<br>
+                    smallest fault<br>
+                    to the <span>biggest job.</span>
+                </h2>
+
+                <p>
+                    Heavy-duty trucks, agricultural machinery,
+                    generators, motorcycles and diesel engines.
+                    Different machines. One workshop focused
+                    on getting the job done.
+                </p>
+
+                <a href="#work" class="journey-link">
+                    EXPLORE OUR SERVICES ↗
+                </a>
+            </div>
+
+            <span class="journey-side">BUILT FOR THE WORK THAT MATTERS</span>
+
+        </article>
+
+
+        <!-- CHAPTER 03 -->
+        <article class="journey-chapter">
+
+            <span class="journey-number">03</span>
+
+            <div class="journey-content">
+                <span class="journey-label">OUR STANDARD / THE APPROACH</span>
+
+                <h2>
+                    Understand<br>
+                    the problem.<br>
+                    <span>Get it right.</span>
+                </h2>
+
+                <p>
+                    Every repair starts with understanding what's
+                    wrong. We believe in proper diagnosis,
+                    clear communication and careful workmanship.
+                </p>
+
+                    <a href="https://wa.me/27685792615?text=Hello%2C%20I%20would%20like%20to%20work%20with%20you."
+                        target="_blank"
+                        rel="noopener"
+                        class="journey-link">
+                            LET'S GET TO WORK ↗
+                    </a>
+            </div>
+
+            <span class="journey-side">T & L AUTOLOGIC / KEEP IT RUNNING</span>
+
+        </article>
+
+
+        <!-- BOTTOM INFORMATION -->
+        <div class="journey-footer">
+            <span id="journey-counter">01 / 03</span>
+            <span>SCROLL TO DISCOVER <span class="arrow">↓</span></span>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="partners" id="partners" aria-labelledby="partnersTitle">
+  <div class="p-head">
+    <h2 id="partnersTitle">Partners we work with</h2>
+    <p>Building trusted relationships through reliable service, professional standards and a commitment to quality.</p>
+  </div>
+    <div class="p-track" id="pTrack" tabindex="0" role="region" aria-label="Partners, scroll horizontally">
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/castol.jpeg" alt="Castrol logo">
+        </div>
+        <div>
+            <h3>Castrol</h3>
+            <p>Supporting reliable vehicle maintenance and workshop servicing.</p>
+        </div>
+    </article>
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/standard-bank.jpeg" alt="Castrol logo">
+        </div>
+        <div>
+            <h3>Standard Bank</h3>
+            <p>Professional financial services and business support.</p>
+        </div>
+    </article>
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/saps.jpeg" alt="Castrol logo">
+        </div>
+        <div>
+            <h3>South African Police Service</h3>
+            <p>Vehicle maintenance and servicing support for public-sector operations.</p>
+        </div>
+    </article>
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/nedbank.jpeg" alt="Castrol logo">
+        </div>
+        <div>
+            <h3>Nedbank</h3>
+            <p>Banking solutions supporting business growth and operations.</p>
+        </div>
+    </article>
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/labor.jpeg" alt="Castrol logo">
+        </div>
+
+        <div>
+            <h3>Department of Labour</h3>
+            <p>Committed to professional standards and workplace compliance.</p>
+        </div>
+    </article>
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/dp-works.jpeg" alt="Castrol logo">
+        </div>
+        <div>
+            <h3>Department of Public Works</h3>
+            <p>Supporting the maintenance of government transport and equipment.</p>
+        </div>
+    </article>
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/innovation-group.jpeg" alt="Castrol logo">
+        </div>
+        <div>
+            <h3>Innovation Group</h3>
+            <p>Building relationships through dependable service delivery.</p>
+        </div>
+    </article>
+
+    <article class="p-card">
+         <div class="p-logo">
+            <img src="images/medi-logistics.png" alt="Castrol logo">
+        </div>
+        <div>
+            <h3>Medi Logistics</h3>
+            <p>Supporting reliable fleet operations and vehicle maintenance.</p>
+        </div>
+    </article>
+
+</div>
+  <div class="p-nav">
+    <button class="p-btn" id="pPrev" type="button" aria-label="Previous partners"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <button class="p-btn" id="pNext" type="button" aria-label="Next partners"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+</section>
+
+
+<section class="why-section" id="about">
+
+    <div class="why-layout">
+
+        <!-- LEFT: FIXED IMAGE -->
+        <div class="why-visual">
+
+            <div class="why-image">
+                <img src="images/heavy-machinery.jpg"
+                     alt="T and L Autologic workshop">
+
+                <div class="why-image-overlay"></div>
+
+                <div class="why-image-caption">
+                    <span>T & L AUTOLOGIC</span>
+                    <p>BUILT FOR THE MACHINES THAT KEEP YOU MOVING.</p>
+                </div>
+            </div>
+
+            <div class="why-image-index">
+                <span>01</span>
+                <span> / ABOUT THE WORKSHOP</span>
+            </div>
+
+        </div>
+
+
+        <!-- RIGHT: FLOATING TEXT -->
+        <div class="why-content">
+
+            <div class="why-intro">
+                <span class="why-label">WHY CHOOSE US / ABOUT US</span>
+
+                <h2>
+                    The people<br>
+                    behind the<br>
+                    <span>performance.</span>
+                </h2>
+
+                <p>
+                    Machines do the heavy lifting. We make sure
+                    they're ready for it. At T & L Autologic,
+                    our focus is on dependable repairs,
+                    practical solutions and keeping your
+                    equipment working.
+                </p>
+            </div>
+
+
+            <!-- TEXT BLOCK 01 -->
+            <article class="why-block">
+                <span class="why-number">01 / OUR EXPERIENCE</span>
+
+                <h3>We understand the work your machines do.</h3>
+
+                <p>
+                    From heavy-duty trucks to agricultural machinery,
+                    generators and diesel engines, we understand
+                    that every machine has a job to do.
+                    Our approach starts with understanding
+                    the equipment and the demands placed on it.
+                </p>
+            </article>
+
+
+            <!-- TEXT BLOCK 02 -->
+            <article class="why-block">
+                <span class="why-number">02 / OUR APPROACH</span>
+
+                <h3>Diagnose first. Repair with purpose.</h3>
+
+                <p>
+                    We believe good repairs begin with identifying
+                    the actual problem. We focus on proper diagnosis,
+                    clear communication and practical solutions
+                    rather than unnecessary work.
+                </p>
+            </article>
+
+
+            <!-- TEXT BLOCK 03 -->
+            <article class="why-block">
+                <span class="why-number">03 / OUR COMMITMENT</span>
+
+                <h3>Your uptime matters.</h3>
+
+                <p>
+                    When equipment is out of action, work can fall
+                    behind. Our goal is to provide attentive
+                    workmanship and dependable service that
+                    helps you get back to what matters.
+                </p>
+            </article>
+
+
+            <!-- FINAL BLOCK -->
+            <article class="why-block why-last">
+                <span class="why-number">04 / T & L AUTOLOGIC</span>
+
+                <h3>Let's get your machine back to work.</h3>
+
+                <p>
+                    Whatever the machine, let's talk about
+                    getting it running again.
+                </p>
+
+                <a href="https://wa.me/27685792615?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20workshop%20services."
+                    class="why-link"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        SPEAK TO OUR WORKSHOP <span>↗</span>
+                </a>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     WORKSHOP SERVICE DIRECTORY
+================================= -->
+
+<section class="service-directory" id="services">
+    <div id="work">
+        
+    </div>
+
+    <div class="service-wrap">
+
+        <!-- SECTION INTRO -->
+        <div class="service-intro">
+
+            <div>
+                <span class="service-eyebrow">02 / THE WORKSHOP</span>
+                <h2>
+                    One workshop.<br>
+                    <span>Many machines.</span>
+                </h2>
+            </div>
+
+            <p>
+                From everyday maintenance to complex mechanical
+                repairs, explore the services we provide to keep
+                your equipment working.
+            </p>
+
+        </div>
+
+
+        <!-- SERVICE DIRECTORY -->
+        <div class="service-directory-grid">
+
+            <!-- LEFT: TABLE OF CONTENTS -->
+            <div class="service-index">
+
+                <div class="index-heading">
+                    <span>SERVICE DIRECTORY</span>
+                    <span>01 — 05</span>
+                </div>
+
+                <div class="service-options">
+
+                    <button class="service-row active" data-service="0">
+                        <span class="row-number">01</span>
+                        <span class="row-name">Heavy Duty Trucks</span>
+                        <span class="row-arrow">↗</span>
+                    </button>
+
+                    <button class="service-row" data-service="1">
+                        <span class="row-number">02</span>
+                        <span class="row-name">Agricultural Machinery</span>
+                        <span class="row-arrow">↗</span>
+                    </button>
+
+                    <button class="service-row" data-service="2">
+                        <span class="row-number">03</span>
+                        <span class="row-name">Generators & Power</span>
+                        <span class="row-arrow">↗</span>
+                    </button>
+
+                    <button class="service-row" data-service="3">
+                        <span class="row-number">04</span>
+                        <span class="row-name">Motorcycle Repairs</span>
+                        <span class="row-arrow">↗</span>
+                    </button>
+
+                    <button class="service-row" data-service="4">
+                        <span class="row-number">05</span>
+                        <span class="row-name">Diesel Engines</span>
+                        <span class="row-arrow">↗</span>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- RIGHT: SERVICE DETAILS -->
+            <div class="service-detail">
+
+                <div class="detail-top">
+                    <span id="detail-number">01 / 05</span>
+                    <span id="detail-category">TRANSPORT & FLEET</span>
+                </div>
+
+                <div class="detail-image">
+                    <img id="detail-image"
+                         src="images/heavy-machinery.jpg"
+                         alt="Heavy duty truck servicing">
+                </div>
+
+                <div class="detail-content">
+
+                    <h3 id="detail-title">Heavy Duty Trucks</h3>
+
+                    <p id="detail-description">
+                        Keeping commercial vehicles on the road
+                        through servicing, mechanical repairs
+                        and fault diagnosis.
+                    </p>
+
+                    <div class="detail-services">
+
+                        <span>WHAT WE HANDLE</span>
+
+                        <ul id="detail-list">
+                            <li>Fleet servicing and maintenance</li>
+                            <li>Brakes and suspension</li>
+                            <li>Gearboxes and clutches</li>
+                            <li>Electrical fault diagnosis</li>
+                            <li>Breakdown diagnosis</li>
+                        </ul>
+
+                    </div>
+
+                   <a href="https://wa.me/27685792615?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20workshop%20services."
+                    class="detail-cta"
+                    target="_blank"
+                    rel="noopener noreferrer">
+                        ENQUIRE ABOUT THIS SERVICE
+                        <span>↗</span>
+                    </a>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =================================
+     FINAL CONTACT CTA
+================================= -->
+
+<section class="workshop-cta">
+
+    <div class="cta-inner">
+
+        <span class="service-eyebrow">03 / LET'S GET TO WORK</span>
+
+        <h2>
+            Don't let downtime<br>
+            <span>hold you back.</span>
+        </h2>
+
+        <p>
+            Have a machine that needs attention?
+            Talk to our workshop and let's discuss
+            the right way forward.
+        </p>
+
+        <a href="https://wa.me/27685792615?text=Hello%2C%20I%20would%20like%20to%20get%20in%20touch%20with%20your%20workshop."
+            class="workshop-button"
+            target="_blank"
+            rel="noopener noreferrer">
+                GET IN TOUCH <span>↗</span>
+            </a>
+
+    </div>
+
+    <div class="cta-watermark">T&L</div>
+
+</section>
+
+
+
+<!-- CONTACT MODAL -->
+<!-- <div class="contact-modal" id="contactModal">
+
+    <div class="contact-overlay" data-contact-close></div>
+
+    <div class="contact-box">
+
+        <button class="contact-close" data-contact-close>&times;</button>
+
+        <span class="contact-label">LET'S TALK / 01</span>
+
+        <h2>Have a project<br>in mind?</h2>
+
+        <p>Tell us a little about what you need. We'll get back to you.</p>
+
+        <form action="https://formsubmit.co/tlautologic9@gmail.com" method="POST">
+
+            <input type="hidden" name="_subject" value="New Website Enquiry">
+            <input type="hidden" name="_template" value="table">
+
+            <div class="contact-fields">
+
+                <input type="text" name="name" placeholder="Your name" required>
+
+                <input type="email" name="email" placeholder="Email address" required>
+
+                <input type="tel" name="phone" placeholder="Phone number">
+
+                <input type="text" name="subject" placeholder="What is this about?" required>
+
+                <textarea name="message" placeholder="Tell us about your project..." required></textarea>
+
+            </div>
+
+            <button type="submit" class="contact-submit">
+                Send Message ↗
+            </button>
+
+        </form>
+
+    </div>
+</div> -->
+
+
+
+<!-- =================================
+     FOOTER
+================================= -->
+
+<footer class="main-footer" >
+
+    <div class="footer-main">
+
+        <!-- BRAND -->
+        <div class="footer-brand">
+
+            <a href="#hero" class="footer-logo logo">
+                <!-- <span class="footer-mark">T&L</span>
+                <span>T & L AUTOLOGIC</span> -->
+                <img src="images/logo-white.png" alt="">
+            </a>
+
+            <p>
+                Workshop solutions for the machines
+                that keep your world moving.
+            </p>
+
+            <span class="footer-tagline">
+                KEEP IT RUNNING.
+            </span>
+
+        </div>
+
+
+        <!-- NAVIGATION -->
+        <div class="footer-column">
+
+            <span class="footer-heading">EXPLORE</span>
+
+            <a href="#hero">Home</a>
+            <a href="#about">Why Choose Us</a>
+            <a href="#work">Our Services</a>
+             <a href="#partners">Partners</a>
+            <a href="https://wa.me/27685792615"
+                target="_blank"
+                rel="noopener">
+                    Contact
+            </a>
+
+        </div>
+
+
+        <!-- SERVICES -->
+        <div class="footer-column">
+
+            <span class="footer-heading">OUR WORKSHOP</span>
+
+            <a href="#work">Heavy Duty Trucks</a>
+            <a href="#work">Agricultural Machinery</a>
+            <a href="#work">Generators</a>
+            <a href="#work">Motorcycle Repairs</a>
+            <a href="#work">Diesel Engines</a>
+
+        </div>
+
+
+        <!-- CONTACT -->
+        <div class="footer-column footer-contact">
+
+            <span class="footer-heading">GET IN TOUCH</span>
+
+            <p>Have a machine that needs attention?</p>
+
+            <a href="tel:YOURNUMBER">+27 68 579 2615</a>
+            <a href="mailto:YOUREMAIL">tlautologic9@gmail.com</a>
+
+            <span class="footer-location">
+                95 Sharratt St,Bergville 3350
+            </span>
+             <span class="footer-location">
+                81 Newcastle Rd, Ladysmith 3370
+            </span>
+
+        </div>
+
+    </div>
+
+
+    <!-- BOTTOM FOOTER -->
+    <div class="footer-bottom">
+
+        <span>
+            © <span id="footer-year"></span>
+            T & L AUTOLOGIC. ALL RIGHTS RESERVED.
+        </span>
+
+        <span>BUILT FOR THE WORK THAT MATTERS.</span>
+
+        <a href="#hero">BACK TO TOP ↑</a>
+
+    </div>
+
+</footer>
+
+
+
+
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
